@@ -1,8 +1,8 @@
 {
-  "collapse-filter": false,
-  "search": "tag:",
+  "collapse-filter": true,
+  "search": "",
   "showTags": true,
-  "showAttachments": false,
+  "showAttachments": true,
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
@@ -13,18 +13,39 @@
         "a": 1,
         "rgb": 14701138
       }
+    },
+    {
+      "query": "path:source  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:templates  ",
+      "color": {
+        "a": 1,
+        "rgb": 11657298
+      }
+    },
+    {
+      "query": "path:examples  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
     }
   ],
   "collapse-display": true,
-  "showArrow": false,
+  "showArrow": true,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1.63125,
+  "lineSizeMultiplier": 1.04427083333333,
   "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
+  "centerStrength": 0.416666666666667,
+  "repelStrength": 14.375,
+  "linkStrength": 0.822916666666667,
   "linkDistance": 250,
-  "scale": 1,
-  "close": true
+  "scale": 0.5087618855792552,
+  "close": false
 }

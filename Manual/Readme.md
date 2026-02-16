@@ -1,8 +1,19 @@
+---
+tags: [python, roadmap, manual]
+aliases: ["Python Learn Roadmap"]
+---
 
 # Python Learn Roadmap
 
+[[README|Архитектура проекта]]
+[[Tag_Index|Теги и навигация]]
+
 ## Основы
-[[Basic _Syntax]]
+[[Basic _Syntax|Синтаксис Python]]
+
+## Roadmap
+[[Manual/Roadmap_Python/00-Overview|Roadmap: Python Developer]]
+[[Manual/Roadmap_Python/13-Levels-Competencies|Компетенции по уровням]]
 ### 1. Синтаксис и типы данных
 - Переменные и типы (int, str, float, bool)
 - Операторы (арифметические, логические, сравнения)

@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"n0","type":"file","file":"Manual/Roadmap_Python/00-Overview.md","x":-20,"y":-40,"width":320,"height":120},
+		{"id":"n1","type":"file","file":"Manual/Roadmap_Python/01-Learn-Basics.md","x":-520,"y":140,"width":300,"height":100},
+		{"id":"n2","type":"file","file":"Manual/Roadmap_Python/02-Data-Structures-Algorithms.md","x":-520,"y":270,"width":300,"height":100},
+		{"id":"n3","type":"file","file":"Manual/Roadmap_Python/03-OOP.md","x":-520,"y":400,"width":300,"height":100},
+		{"id":"n7","type":"file","file":"Manual/Roadmap_Python/07-Concurrency.md","x":440,"y":140,"width":300,"height":100},
+		{"id":"n8","type":"file","file":"Manual/Roadmap_Python/08-Static-Typing.md","x":440,"y":270,"width":300,"height":100},
+		{"id":"n9","type":"file","file":"Manual/Roadmap_Python/09-Code-Quality-Docs.md","x":440,"y":400,"width":300,"height":100},
+		{"id":"n10","type":"file","file":"Manual/Roadmap_Python/10-Testing.md","x":440,"y":530,"width":300,"height":100},
+		{"id":"n11","type":"file","file":"Manual/Roadmap_Python/11-DevOps.md","x":440,"y":660,"width":300,"height":100},
+		{"id":"n12","type":"file","file":"Manual/Roadmap_Python/12-Common-Packages.md","x":-80,"y":680,"width":300,"height":100},
+		{"id":"n5","type":"file","file":"Manual/Roadmap_Python/05-Packaging-Environments.md","x":-80,"y":420,"width":300,"height":100},
+		{"id":"n6","type":"file","file":"Manual/Roadmap_Python/06-Frameworks.md","x":-80,"y":550,"width":300,"height":110},
+		{"id":"n4","type":"file","file":"Manual/Roadmap_Python/04-Advanced-Python.md","x":-80,"y":300,"width":300,"height":100}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"n0","fromSide":"bottom","toNode":"n1","toSide":"top"},
+		{"id":"e2","fromNode":"n0","fromSide":"bottom","toNode":"n2","toSide":"top"},
+		{"id":"e3","fromNode":"n0","fromSide":"bottom","toNode":"n3","toSide":"top"},
+		{"id":"e4","fromNode":"n0","fromSide":"bottom","toNode":"n4","toSide":"top"},
+		{"id":"e5","fromNode":"n0","fromSide":"bottom","toNode":"n5","toSide":"top"},
+		{"id":"e6","fromNode":"n0","fromSide":"bottom","toNode":"n6","toSide":"top"},
+		{"id":"e7","fromNode":"n0","fromSide":"bottom","toNode":"n7","toSide":"top"},
+		{"id":"e8","fromNode":"n0","fromSide":"bottom","toNode":"n8","toSide":"top"},
+		{"id":"e9","fromNode":"n0","fromSide":"bottom","toNode":"n9","toSide":"top"},
+		{"id":"e10","fromNode":"n0","fromSide":"bottom","toNode":"n10","toSide":"top"},
+		{"id":"e11","fromNode":"n0","fromSide":"bottom","toNode":"n11","toSide":"top"},
+		{"id":"e12","fromNode":"n0","fromSide":"bottom","toNode":"n12","toSide":"top"}
+	]
+}
