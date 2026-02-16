@@ -2,7 +2,7 @@
 # Python Learn Roadmap
 
 ## Основы
-[[BasicSyntax]]
+[[Basic _Syntax]]
 ### 1. Синтаксис и типы данных
 - Переменные и типы (int, str, float, bool)
 - Операторы (арифметические, логические, сравнения)
